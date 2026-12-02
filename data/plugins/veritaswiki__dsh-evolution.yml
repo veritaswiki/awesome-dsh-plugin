@@ -1,0 +1,7 @@
+url: https://github.com/veritaswiki/dsh-evolution
+name: veritaswiki/dsh-evolution
+category: skill
+description:
+  en: 'Reviews finished turns, distills reusable skills as drafts into ~/.dsh/skills/.staging, runs four code-level safety gates, and surfaces grouped Tidy actions, optional directive fusion, undoable archive-backed reject, and SHA-256 ledger rollback. Off by default: when enabled it sends a bounded session excerpt (24 messages / 24000 characters) to the current session model (or an optional OpenAI-compatible endpoint). Its bundle patch touches only this plugin; the optional standalone mobile PWA server listens on 127.0.0.1:18890 by default, refuses non-loopback binds without httpToken, and validates every API/HTML request with SHA-256 timing-safe comparison, while host-mounted routes go through the host Connection trust fence.'
+  zh: '回合结束后复盘会话，将可复用经验蒸馏为草稿写入 ~/.dsh/skills/.staging，经四道代码级闸门校验后提供 Tidy 分组直出、可选批示融合、驳回归档可撤销与 SHA-256 账本单条回滚。默认关闭：开启后才会发送有上限的会话摘录（24 条 / 24000 字符）给当前会话模型（或可选的 OpenAI 兼容端点）。随包补丁仅配置本插件；可选的独立手机 PWA 服务默认仅监听 127.0.0.1:18890，非回环地址未设 httpToken 拒绝启动，所有 API/HTML 请求均做 SHA-256 常量时间令牌校验，宿主挂载路由走宿主 Connection 信任闸。'
+icon: https://raw.githubusercontent.com/veritaswiki/dsh-evolution/main/assets/icon-180.png
